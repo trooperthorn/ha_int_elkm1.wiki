@@ -1,3 +1,8 @@
+Automation Example: Push Notification on Voice Event
+Instead of wiring physical audio outputs from the Elk panel, you can use this event to send push notifications or cast TTS to smart speakers.
+
+### Event Payload Structure
+```json
 alias: "Elk-M1: Voice to Notification"
 mode: parallel
 trigger:
